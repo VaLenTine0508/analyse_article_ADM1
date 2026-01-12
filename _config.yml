@@ -1,1 +1,24 @@
+title: "Analyse d'un article scientifique"
+description: "Analyse des communautées de picocyanobactéries lacustres"
+author: "Valentine Poirier"
 
+theme: jekyll-theme-cayman
+
+markdown: kramdown
+highlighter: rouge
+
+lang: fr
+timezone: Europe/Paris
+
+header_pages: 
+  - index.md
+  - DADA2_analyse_article.md
+
+plugins: 
+  - jekyll-seo-tag
+
+exclude: 
+  - "*.Rmd"
+  - "*.Rproj"
+  - "*.Rhistory"
+  - "*gitignore"
